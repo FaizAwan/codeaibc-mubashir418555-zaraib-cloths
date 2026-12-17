@@ -1,0 +1,4 @@
+/* banner strip injected by app.js */
+.banner-strip{background:var(--ink);color:#fff;text-align:center;padding:.55rem 1rem;font-size:.9rem}
+.banner-strip a{display:inline-block;padding-inline:1rem;text-decoration:underline;text-underline-offset:3px}
+.banner-strip a:hover{color:var(--gold)}

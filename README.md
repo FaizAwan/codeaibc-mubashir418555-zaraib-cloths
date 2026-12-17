@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-zaraib-cloths
-ZARAIB CLOTHS by Munashir Sanjrani
+# ZARAIB CLOTHS
+
+Built by **Munashir Sanjrani** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/zaraib-cloths/

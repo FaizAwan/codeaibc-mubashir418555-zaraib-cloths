@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZARAIB Cloths — Premium Pakistani Fashion</title>
+<meta name="description" content="ZARAIB Cloths — premium Pakistani clothing for men, women and kids. Shalwar Kameez, lawn suits, abayas, kurtis and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/banner.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="logo" href="#/">ZARAIB<span>Cloths</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/shop?cat=men">Men</a>
+      <a href="#/shop?cat=women">Women</a>
+      <a href="#/shop?cat=kids">Kids</a>
+      <a href="#/shop?sale=1">Sale</a>
+      <a href="#/about">About</a>
+      <a href="#/contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-form" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search products" aria-label="Search products">
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+      <a class="icon-link" href="#/wishlist" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.6-9.3-9C.9 8.3 2.6 4.6 6 4.2c2-.2 3.8.9 4.7 2.4h2.6c.9-1.5 2.7-2.6 4.7-2.4 3.4.4 5.1 4.1 3.3 7.8C19 16.4 12 21 12 21Z"/></svg>
+        <span class="badge" id="wishCount">0</span>
+      </a>
+      <a class="icon-link" href="#/cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l1.5 12.5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="container" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo footer-logo">ZARAIB<span>Cloths</span></p>
+      <p class="muted">Premium Pakistani fashion for men, women and kids. Quality fabric, honest prices.</p>
+    </div>
+    <div>
+      <p class="footer-head">Shop</p>
+      <a href="#/shop?cat=men">Men</a>
+      <a href="#/shop?cat=women">Women</a>
+      <a href="#/shop?cat=kids">Kids</a>
+      <a href="#/shop?sale=1">Sale</a>
+    </div>
+    <div>
+      <p class="footer-head">Company</p>
+      <a href="#/about">About ZARAIB</a>
+      <a href="#/gallery">Lookbook</a>
+      <a href="#/contact">Contact</a>
+      <a href="#/admin">Owner login</a>
+    </div>
+    <div>
+      <p class="footer-head">Newsletter</p>
+      <p class="muted">New collection updates, straight to you.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <label for="nlEmail" class="sr-only">Email address</label>
+        <input type="email" id="nlEmail" placeholder="Your email" required>
+        <button type="submit" class="btn btn-gold">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> ZARAIB Cloths. All rights reserved.</p>
+    <p>Created by Muhammad Mubashir Ameen Sanjrani Baloch</p>
+  </div>
+</footer>
+
+<!-- Size chart modal -->
+<div class="modal" id="sizeChartModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="sizeChartTitle">
+    <button class="modal-close" data-close aria-label="Close">✕</button>
+    <h2 id="sizeChartTitle">Size chart</h2>
+    <div class="tabs" id="sizeTabs">
+      <button class="tab active" data-tab="men">Men</button>
+      <button class="tab" data-tab="women">Women</button>
+    </div>
+    <div id="sizeChartBody"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages/home.js"></script>
+<script src="js/pages/shop.js"></script>
+<script src="js/pages/product.js"></script>
+<script src="js/pages/cart.js"></script>
+<script src="js/pages/pages.js"></script>
+<script src="js/pages/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
